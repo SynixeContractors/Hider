@@ -1,3 +1,9 @@
 .hemttout/
 units.txt
 groups.txt
+*.pbo
+hemtt
+hemtt.exe
+*.biprivatekey
+*.hemttprivatekey
+releases/
