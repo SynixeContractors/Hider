@@ -1,7 +1,7 @@
 name = "Synixe Hider";
 picture = "logo_ca.paa";
 actionName = "GitHub";
-action = "https://github.com/SynixeContractors/Hide";
+action = "https://github.com/SynixeContractors/Hider";
 description = "Synixe Hider hides units we do not want";
 logo = "logo_ca.paa";
 logoOver = "logo_ca.paa";
